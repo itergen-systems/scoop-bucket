@@ -1,0 +1,31 @@
+{
+  "version": "0.1.1",
+  "description": "Lightweight, IDE-agnostic CLI for managing git-backed copyright headers",
+  "homepage": "https://github.com/itergen-systems/Rightstamp",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/itergen-systems/Rightstamp/releases/download/v0.1.1/rightstamp-0.1.1-windows-x86_64.zip",
+      "hash": "5c77a2b35cb1564d2e1521f58d7ba69f338beb4b9da74fbb52d3f90b371bcdc0"
+    },
+    "arm64": {
+      "url": "https://github.com/itergen-systems/Rightstamp/releases/download/v0.1.1/rightstamp-0.1.1-windows-arm64.zip",
+      "hash": "b46b44f360f1c221c913f88548556afda636e8af5d694f8a6b339d967721b577"
+    }
+  },
+  "bin": "rightstamp.exe",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/itergen-systems/Rightstamp/releases/download/v$version/rightstamp-$version-windows-x86_64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/itergen-systems/Rightstamp/releases/download/v$version/rightstamp-$version-windows-arm64.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS"
+    }
+  }
+}
